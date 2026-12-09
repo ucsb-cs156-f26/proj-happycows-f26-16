@@ -1,0 +1,9 @@
+name: "66-apply-merge-labels: Apply Merge Labels"
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  apply-merge-labels:
+    uses: ucsb-cs156/workflows/.github/workflows/66-apply-merge-labels.yml@dj-addAutotagWorkflow
