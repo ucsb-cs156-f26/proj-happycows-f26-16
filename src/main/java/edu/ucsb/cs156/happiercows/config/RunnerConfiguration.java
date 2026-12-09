@@ -25,6 +25,7 @@ public class RunnerConfiguration {
       log.info("wiremock mode");
       wiremockService.init();
       log.info("wiremockApplicationRunner completed");
+      nonexistentFunction();
     };
   }
 
