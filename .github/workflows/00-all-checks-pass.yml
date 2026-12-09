@@ -28,6 +28,6 @@ permissions:
 
 jobs:
   enforce: # the name "enforce" is important here; do not change it (see above)
-    uses: ucsb-cs156/workflows/.github/workflows/00-all-checks-pass.yml@main
+    uses: ucsb-cs156/workflows/.github/workflows/00-all-checks-pass.yml@dj-addAutotagWorkflow
     secrets:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

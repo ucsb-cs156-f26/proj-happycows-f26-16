@@ -1,0 +1,9 @@
+name: "65-scan-for-labels: Autotag FIXME Labels"
+
+on:
+  pull_request:
+  pull_request_review:
+
+jobs:
+  call-scan-for-labels:
+    uses: ucsb-cs156/workflows/.github/workflows/65-scan-for-labels.yml@dj-addAutotagWorkflow
