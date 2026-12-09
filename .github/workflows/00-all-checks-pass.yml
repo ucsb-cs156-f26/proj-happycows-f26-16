@@ -15,10 +15,8 @@ on:
       - main
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
-  pull-requests: read
+  pull-requests: write
+  actions: read
 
 
 # The name "enforce" for this job is important; do not change it. The
